@@ -1,0 +1,66 @@
+
+.hero { min-height: 100vh; background: #5de0e6 100%; color:  #64748B ;
+
+}
+.delius-regular {
+  font-family: "Delius", cursive;
+  font-style: normal;
+}
+
+#foto {
+    width: 160px; height: 160px; border-radius:50%; object-fit: cover;
+}
+.main { 
+  width: 100%;          
+  height: auto;         
+  max-height: 100vh;    
+  object-fit: contain;  
+}
+
+.montana {
+position: absolute;
+left: 50%;
+transform: translateX(-50%);
+bottom: -60px; 
+width: clamp(140px, 55vw, 520px); z-index: 1;
+height: auto;
+display: block;
+} 
+
+
+.cloud.left { left: 0; margin: 1rem; }
+.cloud.right { right: 0; margin: 1rem; }
+
+.cloud-left, .cloud-right { width: clamp(160px, 22vw, 400px); height: auto; z-index: 1; }
+@media (max-width: 576px) { .cloud-left, .cloud-right { width: clamp(160px, 22vw, 400px)  }}
+
+ 
+
+.jumbotron h2, .jumbotron h3, .skills h2, .skills h3 {
+  color: #64748B;
+}
+.jumbotron{
+display: block;
+height: auto; 
+padding-bottom: 1rem;
+min-height: clamp(420px, 55vh, 720px); 
+}
+.footer {
+  background-color: #5de0e6;
+}
+.footer p{
+  color: white !important;
+}
+hr.triple-dots{border:0;
+width: clamp(120px, 24vw, 240px); 
+height: 16px;
+margin: 0 auto;
+position: relative;
+color: currentColor;
+}
+.cloud2 {
+  top: -144px !important;
+}
+.cloud3 {
+  top: -135px !important;
+}
